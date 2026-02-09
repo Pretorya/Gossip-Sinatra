@@ -1,0 +1,22 @@
+<html>
+  <head>
+    <title>The Gossip Project</title>
+  </head>
+  <body>
+  <h1>All the gossips!</h1>
+
+    <ul>
+      <% gossips.each_with_index do |gossip, index| %>
+        <li>
+          <strong><%= gossip.author %>:</strong>
+          "<%= gossip.content %>" —
+          <a href="/gossip/<%= index %>/">See this gossip</a>
+        </li>
+      <% end %>
+    </ul>
+
+    <p>
+      <a href="/gossip/new">Create a new gossip</a>
+    </p>
+  </body>
+</html>
